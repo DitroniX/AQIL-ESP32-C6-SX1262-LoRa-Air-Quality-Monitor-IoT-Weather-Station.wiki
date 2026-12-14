@@ -4,11 +4,13 @@
 
 ## Latest updates
 
+- **14 December 2026 · Wiki pages reorganised.** On the Docs site, Wiki Home comes first and the other guides are listed alphabetically. Project updates now have their own page.
+
 -   26-03-23 - Boards in stock for purchase.  Initially the SCD41 400 to 5000 ppm, high accuracy variant.
 
--   26-03-12 - Preproduction boards test complete.  Production being scheduled this month.
-
 ## Repository update history
+
+-   26-03-12 - Preproduction boards test complete.  Production being scheduled this month.
 
 -   26-03-02 - Preproduction boards in test.
 

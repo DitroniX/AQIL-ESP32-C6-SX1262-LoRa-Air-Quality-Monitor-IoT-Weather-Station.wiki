@@ -1,5 +1,15 @@
 # The AQIL Schematics
 
+<!-- schematic-pdf-table:start -->
+## Schematic PDF downloads
+
+The colour PDF helps distinguish signals and connections when viewing the schematic on screen. The BK (black) PDF gives fine lines and small component labels stronger contrast, which can make them clearer on some printers, particularly in monochrome. Choose the version that reads best on your printer, and always use the drawing revision that matches your board.
+
+| Board revision | Colour PDF | BK (black) PDF |
+| --- | --- | --- |
+| v1.2603.102 | [Colour](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/AQIL%20ESP32C6%20LoRa%20SCD41%20SDK%20v1.2603.102%20Schematic.pdf) | [BK (black)](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/AQIL%20ESP32C6%20LoRa%20SCD41%20SDK%20v1.2603.102%20Schematic%20BLK.pdf) |
+<!-- schematic-pdf-table:end -->
+
 <!-- board-diagram:start -->
 ## Graphical board overview
 
@@ -14,17 +24,6 @@ Open a diagram in a new tab. The browser fits it to the window; click the image 
 
 Further details may be found in the schematic
 
-[AQIL Schematic (Colour)](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/AQIL%20ESP32C6%20LoRa%20SCD41%20SDK%20v1.2603.102%20Schematic.pdf)
-
-[AQIL Schematic (Black)](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/AQIL%20ESP32C6%20LoRa%20SCD41%20SDK%20v1.2603.102%20Schematic%20BLK.pdf)
-
 ## Related board reference
 
 [Board devices and functions](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/wiki/Board-Devices-and-Functions) connects the devices with their purpose, interfaces, and firmware references.
-
-
-<!-- reviewed-schematic-pdfs:start -->
-## Reviewed schematic PDF downloads
-
-- [AQIL — 1.2603.102](https://github.com/DitroniX/AQIL-ESP32-C6-SX1262-LoRa-Air-Quality-Monitor-IoT-Weather-Station/blob/main/Datasheets%20and%20Information/AQIL%20ESP32C6%20LoRa%20SCD41%20SDK%20v1.2603.102%20Schematic.pdf)
-<!-- reviewed-schematic-pdfs:end -->
